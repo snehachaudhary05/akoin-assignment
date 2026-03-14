@@ -1,0 +1,28 @@
+IDR Logo – Design Notes
+=======================
+
+SYMBOLISM
+The isometric cube is the central motif: its three visible faces represent the three
+dimensions IDR operates across — technology, process, and people — while the solid,
+interlocking geometry conveys structural resilience and systematic thinking, qualities
+essential to digital risk practice.
+
+COLOUR
+Orange (#FF6B00 → #E05500 gradient) crowns the top face to signal energy, urgency,
+and forward momentum — the characteristics of a high-impact training institution.
+Near-black and dark grey on the lateral faces ground the mark in authority and
+professionalism, echoing the serious, regulated environments IDR serves.
+The three-tone palette (orange / black / white) ensures strong contrast at every
+scale, from a 16 × 16 px favicon to a full-bleed conference banner.
+
+TYPOGRAPHY
+Space Grotesk (weight 700) is used for the wordmark "DIGITAL RISK": its geometric,
+slightly technical personality mirrors the cube's angular form while remaining
+highly legible. "INSTITUTE OF" is set in spaced, light-weight small caps to create
+a clear hierarchy — the institution's descriptor is secondary to the brand name.
+
+LEGIBILITY AT SMALL SIZES
+At favicon scale the three-colour cube reads as a clean geometric shape without
+any text clutter; no fine details are lost. The icon-only variant is therefore
+suitable for browser tabs, app icons, and mobile headers, while the full lockup
+is reserved for headers, documents, and print.

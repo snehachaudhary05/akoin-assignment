@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64" role="img" aria-label="Institute of Digital Risk – icon">
+  <title>IDR – Icon</title>
+  <defs>
+    <linearGradient id="topFace" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#FF8533"/>
+      <stop offset="100%" stop-color="#E05500"/>
+    </linearGradient>
+  </defs>
+  <!-- Top face (orange) -->
+  <polygon points="32,8 56,20 32,32 8,20" fill="url(#topFace)"/>
+  <!-- Right face (near-black) -->
+  <polygon points="56,20 56,44 32,56 32,32" fill="#0D0D0D"/>
+  <!-- Left face (dark gray) -->
+  <polygon points="8,20 32,32 32,56 8,44" fill="#2B2B2B"/>
+  <!-- Top edge highlight -->
+  <polyline points="8,20 32,8 56,20" fill="none" stroke="rgba(255,255,255,0.18)" stroke-width="0.8" stroke-linejoin="round"/>
+  <!-- Ridge line -->
+  <line x1="32" y1="8" x2="32" y2="32" stroke="rgba(255,255,255,0.1)" stroke-width="0.6"/>
+  <!-- Bottom vertical edges -->
+  <line x1="32" y1="32" x2="32" y2="56" stroke="rgba(255,255,255,0.05)" stroke-width="0.5"/>
+</svg>
